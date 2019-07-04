@@ -1,4 +1,4 @@
-# erd ⛓️
+
 ![erd](https://github.com/hanseonghye/ShoppingmallProject/blob/master/img/erd.png)
 
 
